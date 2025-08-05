@@ -44,8 +44,8 @@ const bookAppointment = async (req, res) => {
         subject: 'Νέο ραντεβού προς επιβεβαίωση',
         html: `<p>Νέο ραντεβού από τον <strong>${name}</strong> (${phone}) για <strong>${date}</strong> στις <strong>${time}</strong>.</p>
               <p>
-                <a href="${process.env.BASE_URL}/appointments/accept?id=${appointment.id}">✔ Αποδοχή</a> |
-                <a href="${process.env.BASE_URL}/appointments/reject?id=${appointment.id}">❌ Απόρριψη</a>
+                <a href="${process.env.BASE_URL}/api/appointments/accept?id=${appointment.id}">✔ Αποδοχή</a> |
+                <a href="${process.env.BASE_URL}/api/appointments/reject?id=${appointment.id}">❌ Απόρριψη</a>
               </p>`
       });
 

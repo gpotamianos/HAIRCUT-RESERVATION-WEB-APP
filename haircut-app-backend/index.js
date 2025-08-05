@@ -17,11 +17,11 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Routes
-app.use('/auth', require('./routes/authRoutes'));
-app.use('/appointments', require('./routes/appointmentRoutes'));
-app.use('/users', require('./routes/usersRoutes'));
-app.use('/slots', require('./routes/slotRoutes'));
-app.use('/admin', require('./routes/adminRoutes'));
+app.use('api/auth', require('./routes/authRoutes'));
+app.use('api/appointments', require('./routes/appointmentRoutes'));
+app.use('api/users', require('./routes/usersRoutes'));
+app.use('api/slots', require('./routes/slotRoutes'));
+app.use('api/admin', require('./routes/adminRoutes'));
 
 (async () => {
   try {
