@@ -1,0 +1,45 @@
+.App {
+  max-width: 400px;
+  margin: 50px auto;
+  font-family: sans-serif;
+}
+
+input, button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #222;
+  color: white;
+  border: none;
+}
+@media (max-width: 576px) {
+  .img-fluid {
+    height: 400px !important;
+  }
+}
+@media (min-width: 768px) {
+  .haircut-img {
+    height: 350px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .haircut-img {
+    height: 450px;
+  }
+}
+
+.fc-toolbar .fc-button-group > .fc-button:not(:last-child) {
+  margin-right: 0.4rem; /* 0.4rem ή όσο θες */
+}
+
+.fc-toolbar .fc-today-button {
+  font-size: 0.8rem; /* μικρότερο μέγεθος γραμματοσειράς */
+  padding: 0.25rem 0.5rem; /* πιο μικρό padding */
+  min-width: auto; /* να μη πιάνει πολύ χώρο */
+}
+
